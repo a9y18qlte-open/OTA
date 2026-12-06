@@ -1,5 +1,20 @@
 [
   {
+    "datetime": 1796526399,
+    "type": "UNOFFICIAL",
+    "version": "23.2.f4f8e99",
+    "files": [
+      {
+        "filename": "lineage-23.2-20261206-UNOFFICIAL-a9y18qlte.zip",
+        "sha256": "ae247849a0d879fb55a89b89aaa46a2eb4aeb5118103a72c6129f30451308ed0",
+        "size": 1147394764,
+        "url": "https://github.com/a9y18qlte-open/OTA/releases/download/lineage-23.2-20261206-f4f8e99/lineage-23.2-20261206-UNOFFICIAL-a9y18qlte.zip",
+        "os_sdk_level": 36,
+        "os_patch_level": "2026-11-01"
+      }
+    ]
+  },
+  {
     "datetime": 1796487662,
     "type": "UNOFFICIAL",
     "version": "23.2.2df9f4a",
