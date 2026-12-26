@@ -8,6 +8,11 @@ Update feeds for the LineageOS Updater (Settings → System → Updates) on the 
 | `lineage-22.2-4.19/a9y18qlte.json` | LineageOS 22.2 on Linux 4.19 kernel |
 | `lineage-23.2/a9y18qlte.json` | LineageOS 23.2 (Android 16, Linux 4.19 kernel) |
 | `lineage-24.0/a9y18qlte.json` | LineageOS 24.0 (Android 17) |
+| `crdroid-17.0/a9y18qlte.json` | crDroid 17.0 (v13.2, Android 17) |
+| `voltage-17/a9y18qlte.json` | VoltageOS 6.4 (Android 17) |
+| `axion/GMS/a9y18qlte.json` | AxionOS 2.9 GMS (Android 16) |
+| `lunaris-16.2/a9y18qlte.json` | Lunaris-AOSP 3.15 GMS (Android 16) |
+| `pixelos-17.2/a9y18qlte.json` | PixelOS 17.2 (Android 17) |
 
 ---
 

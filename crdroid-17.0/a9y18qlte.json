@@ -1,0 +1,30 @@
+{
+  "response": [
+    {
+      "maintainer": "James Nguyen",
+      "oem": "Samsung",
+      "device": "Samsung Galaxy A9 (2018)",
+      "filename": "crDroidAndroid-17.0-20261225-a9y18qlte-v13.2.zip",
+      "download": "https://github.com/a9y18qlte-open/crDroidAndroid_release/releases/download/crdroid-17.0-20261225-f982d88/crDroidAndroid-17.0-20261225-a9y18qlte-v13.2.zip",
+      "timestamp": 1798205653,
+      "md5": "c5f3b592ff70d6ea955a1dc01bcc0bc5",
+      "sha256": "662e82417fb4819cd68a7c9e7793e279d6c65f7a31398a09879c7ea44ce4dd06",
+      "size": 1330768048,
+      "version": "13.2",
+      "os_patch_level": "2026-12-01",
+      "os_sdk_level": 37,
+      "buildtype": "Unofficial",
+      "forum": "",
+      "gapps": "",
+      "firmware": "",
+      "modem": "",
+      "bootloader": "",
+      "recovery": "",
+      "paypal": "",
+      "telegram": "",
+      "dt": "https://github.com/a9y18qlte-open/android_device_samsung_a9y18qlte/tree/crdroid-17.0",
+      "common-dt": "",
+      "kernel": "https://github.com/a9y18qlte-open/android_kernel_samsung_a9y18qlte/tree/lineage-23.2"
+    }
+  ]
+}

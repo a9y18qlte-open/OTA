@@ -1,0 +1,30 @@
+{
+  "response": [
+    {
+      "maintainer": "James Nguyen",
+      "oem": "Samsung",
+      "device": "Samsung Galaxy A9 (2018)",
+      "filename": "Lunaris-AOSP-a9y18qlte-Community-3.15-GMS-2026122518.zip",
+      "download": "https://downloads.sourceforge.net/project/galaxy-a9-2018-projects/ROM/Lunaris-AOSP/3.15/Lunaris-AOSP-a9y18qlte-Community-3.15-GMS-2026122518/Lunaris-AOSP-a9y18qlte-Community-3.15-GMS-2026122518.zip",
+      "timestamp": 1798223820,
+      "md5": "7d3cb62409663e09806e4b74a7c96bf4",
+      "sha256": "583a289fe188d6940ec20061de770f9dd936bf4c23c81e65c70342f5aa378b60",
+      "size": 2560197020,
+      "version": "3.15",
+      "os_patch_level": "2026-12-01",
+      "os_sdk_level": 36,
+      "buildtype": "Community",
+      "forum": "",
+      "gapps": "yes",
+      "firmware": "",
+      "modem": "",
+      "bootloader": "",
+      "recovery": "",
+      "paypal": "",
+      "telegram": "",
+      "dt": "https://github.com/a9y18qlte-open/android_device_samsung_a9y18qlte/tree/lunaris-16.2",
+      "common-dt": "",
+      "kernel": "https://github.com/a9y18qlte-open/android_kernel_samsung_a9y18qlte/tree/lineage-23.2"
+    }
+  ]
+}

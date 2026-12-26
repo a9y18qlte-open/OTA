@@ -1,0 +1,16 @@
+[
+  {
+    "datetime": 1798199368,
+    "version": "17.2",
+    "files": [
+      {
+        "filename": "PixelOS_a9y18qlte-17.2-20261225-1149.zip",
+        "os_patch_level": "2026-12-05",
+        "os_sdk_level": 37,
+        "sha256": "8731033940bf32266f863b4fc2190d07d9a50626c28c6c7eeeb6b822febacbd1",
+        "size": 2956649145,
+        "url": "https://downloads.sourceforge.net/project/galaxy-a9-2018-projects/ROM/PixelOS/17.2/PixelOS_a9y18qlte-17.2-20261225-1149/PixelOS_a9y18qlte-17.2-20261225-1149.zip"
+      }
+    ]
+  }
+]
