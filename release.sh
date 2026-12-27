@@ -210,7 +210,7 @@ PREV_NOTES=""
 [ -n "$PREV_TAG" ] && PREV_NOTES=$(gh api "repos/$REPO/releases/tags/$PREV_TAG" -q .body 2>/dev/null || true)
 
 changelog() { # <title> <repo dir> <github repo name> <new full sha>
-	local old log
+	local old log compare_json status sha_len
 	[ -n "$4" ] || return 0
 	old=$(echo "$PREV_NOTES" | grep -o "android_$3/commit/[0-9a-f]\{40\}" | head -n 1 | sed 's|.*/||')
 	[ -n "$old" ] || return 0
@@ -218,10 +218,30 @@ changelog() { # <title> <repo dir> <github repo name> <new full sha>
 	echo "#### $1" >> "$NOTES_TMP"
 	if [ "$old" = "$4" ]; then
 		echo "No changes since \`$PREV_TAG\`." >> "$NOTES_TMP"
-	elif log=$(git -C "$2" log --no-merges --format='- `%h` - %s' "$old..$4" 2>/dev/null | head -n 100) && [ -n "$log" ]; then
-		echo "$log" >> "$NOTES_TMP"
+	elif git -C "$2" cat-file -e "$old^{commit}" 2>/dev/null && git -C "$2" merge-base --is-ancestor "$old" "$4" 2>/dev/null; then
+		if log=$(git -C "$2" log --no-merges --format='- `%h` - %s' "$old..$4" 2>/dev/null | head -n 100) && [ -n "$log" ]; then
+			echo "$log" >> "$NOTES_TMP"
+		else
+			echo "No non-merge changes since \`$PREV_TAG\`." >> "$NOTES_TMP"
+		fi
+	elif compare_json=$(gh api "repos/a9y18qlte-open/android_$3/compare/$old...$4" 2>/dev/null); then
+		status=$(echo "$compare_json" | jq -r '.status // ""')
+		sha_len=7
+		[[ "$3" == kernel_* ]] && sha_len=9
+		if [ "$status" = "identical" ]; then
+			echo "No changes since \`$PREV_TAG\`." >> "$NOTES_TMP"
+		elif [ "$status" = "ahead" ]; then
+			log=$(echo "$compare_json" | jq -r --argjson n "$sha_len" '.commits | reverse[] | select((.parents | length) <= 1) | "- `\(.sha[0:$n])` - \(.commit.message | split("\n")[0])"' | head -n 100)
+			if [ -n "$log" ]; then
+				echo "$log" >> "$NOTES_TMP"
+			else
+				echo "No non-merge changes since \`$PREV_TAG\`." >> "$NOTES_TMP"
+			fi
+		else
+			echo "Not available (\`${old:0:9}\` is not an ancestor of the build)." >> "$NOTES_TMP"
+		fi
 	else
-		echo "Not available (\`${old:0:9}\` is not an ancestor of the build)." >> "$NOTES_TMP"
+		echo "Not available (\`${old:0:9}\` is missing locally and GitHub compare failed)." >> "$NOTES_TMP"
 	fi
 }
 
