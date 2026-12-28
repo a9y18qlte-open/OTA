@@ -1,3 +1,17 @@
-{
-  "response": []
-}
+[
+  {
+    "datetime": 1798372804,
+    "type": "UNOFFICIAL",
+    "version": "24.0.0a89882",
+    "files": [
+      {
+        "filename": "lineage-24.0-20261227-UNOFFICIAL-a9y18qlte.zip",
+        "sha256": "a98ac4ccbefcec05e5b3de4a81461bc9b204be0ce54e1f2a905f44e76c268584",
+        "size": 1180536360,
+        "url": "https://github.com/a9y18qlte-open/OTA/releases/download/lineage-24.0-20261227-0a89882/lineage-24.0-20261227-UNOFFICIAL-a9y18qlte.zip",
+        "os_sdk_level": 37,
+        "os_patch_level": "2026-12-01"
+      }
+    ]
+  }
+]
